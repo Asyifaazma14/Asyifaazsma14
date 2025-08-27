@@ -6,4 +6,4 @@ Saya seorang Mahasiswa Semester 5 di **Institut Teknologi Garut**. Dengan Prodi 
 
 Saya saat ini sedang mengikuti program **Asah Dicoding 2025** dengan konsentrasi Machine Learning.<br>
 
-Jika kamu tertarik untuk berkenalan denganku, silakan ikuti akun [Linkedin][(https://www.linkedin.com/in/asyifa-azsma-homsatin-6a92b9348/)]ku ya.
+Jika kamu tertarik untuk berkenalan denganku, silakan ikuti akun [Linkedin][(https://www.linkedin.com/in/asyifa-azsma-homsatin-6a92b9348/)] ku ya.
